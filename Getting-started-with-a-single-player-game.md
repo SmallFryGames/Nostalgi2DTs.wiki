@@ -1,1 +1,0 @@
-After you have setup the engine from the getting started section.
