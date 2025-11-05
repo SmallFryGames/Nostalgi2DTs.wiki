@@ -1,0 +1,1 @@
+To get started with Nostalgi you should first download the latest engine release-package or clone the source code from this repository
